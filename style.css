@@ -1,0 +1,58 @@
+/* Nền và chữ cơ bản */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    background-color: pink;
+
+    /* Animation đổi màu nền */
+    animation: doiMau 6s infinite;
+}
+
+/* Tiêu đề */
+h1 {
+    color: red;
+    text-align: center;
+}
+
+/* Animation đổi màu nền */
+@keyframes doiMau {
+    0%   { background-color: pink; }
+    25%  { background-color: lightblue; }
+    50%  { background-color: lightgreen; }
+    75%  { background-color: lavender; }
+    100% { background-color: pink; }
+}
+
+/* Nút bấm */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background: #ff6699;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff3377;
+}
+
+/* ⭐ Hiệu ứng chữ đổi màu lung linh */
+.rainbow {
+    font-weight: bold;
+    animation: mauSac 3s infinite;
+}
+
+/* ⭐ Keyframes đổi màu chữ */
+@keyframes mauSac {
+    0%   { color: red; }
+    25%  { color: orange; }
+    50%  { color: blue; }
+    75%  { color: purple; }
+    100% { color: red; }
+}
